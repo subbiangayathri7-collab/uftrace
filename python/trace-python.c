@@ -327,7 +327,7 @@ static void write_symtab(const char *dirname)
 		int size = fwrite(buf, 1, len, fp);
 
 		if (size < 0)
-			pr_err("failed to write python symbol file");
+			pr_err("failed to write python symbol file\n");
 
 		len -= size;
 		buf += size;
